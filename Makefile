@@ -6,7 +6,6 @@ SRC_MAIN = main.c
 SRC_STU  = student.c
 
 all : build
-
 # Schritt 1: .c → .o (Compiler)
 main.o : main.c
 	$(CC) $(CFLAGS) -c $(SRC_MAIN) -o main.o
